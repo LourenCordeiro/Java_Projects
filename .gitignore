@@ -1,0 +1,44 @@
+### Java / compilação ###
+*.class
+*.jar
+*.war
+*.log
+hs_err_pid*
+
+### Build (Maven / Gradle) ###
+target/
+build/
+.gradle/
+
+### IntelliJ IDEA ###
+out/
+out-test/
+.idea/
+*.iml
+
+### VS Code ###
+.vscode/
+
+### Cursor ###
+.cursor/
+
+### Eclipse / NetBeans ###
+.classpath
+.project
+.settings/
+nbproject/
+
+### Windows ###
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+### OneDrive ###
+.849C9593-D756-4E56-8D6E-42412F2A707B
+
+### Arquivos temporários ###
+*.tmp
+*.bak
+*.swp
